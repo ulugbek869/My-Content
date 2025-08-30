@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        .bl:hover{
+            background: linear-gradient(180deg, #52483E 0%, #8B8782 100%);
+        }
+        body{
+            background: #F5F5F5;
+        }
+
+        @media(max-width:640px){
+            .container{
+                max-width: 600px;
+            }
+
+        }
+    </style>
+</head>
+<body>
+   <header class="pt-[33px]">
+        <div class="container max-w-7xl mx-auto">
+            <nav class="flex items-center justify-between">
+                <div class="flex gap-[5px]">
+                    <img class="xl:w-[26px] xl:h-[26px] sm:w-[26px] sm:h-[26px]" src="./Waveform.svg" alt="">
+                    <h1 class="font-semibold xl:text-[20px] sm:text-[20px] text-[#52483E]">Resonance</h1>
+                </div>
+                <img class="xl:hidden sm:flex" src="./List.svg" alt="">
+                <ul class="xl:flex xl:items-center xl:justify-around xl:w-[30%] sm:hidden">
+                    <li class="">
+                        <a class="text-[16px] text-[#666666] hover:text-[#000000]" href="./index.html">Home</a>
+                    </li>
+                    <li class="">
+                        <a class="text-[16px] text-[#666666] hover:text-[#000000]" href="./index3.html">Tech Specs</a>
+                    </li>
+                    <button class="bl text-[16px] w-[141px] h-[44px] rounded-[24px] text-[#52483E] border-2 hover:text-white duration-700">Compare</button>
+                </ul>
+            </nav>
+        </div>
+    </header>
+      <main>
+        <section class="py-[80px] px-[100px]">
+            <div class="container max-w-7xl mx-auto">
+                <div>
+                    <div>
+                        <h1 class="font-semibold text-[56px] text-[#52483E] xl:w-[860px] sm:w-[372px] text-center xl:translate-x-[200px] sm:translate-x-[30px]">Compare Resonance models</h1>
+                        <br>
+                        <p class="text-[24px] text-[#8B8782] text-center">Get help choosing. Chat with a Specialist.</p>
+                    </div>
+                    <br><br>
+                    <div class="flex items-center justify-around xl:w-[100%] sm:w-[300px] xl:h-[1570px] xl:bg-[#F5F5F5] sm:bg-white rounded-[24px]">
+                        <div class="p-[24px] bg-white rounded-[24px] w-[486px]">
+                            <div class="rounded-[24px] xl:bg-[#F5F5F5] p-[24px] flex items-center justify-center flex-col">
+                                <h2 class="font-semibold text-[42px] text-[#52483E]">Aura Pro II</h2>
+                                <img class="hover:scale-120 duration-700" src="./Headphone Images.svg" alt="">
+                                <p class="text-[#8B8782] text-[18px]">Starting at $320</p>
+                                <br>
+                                <button class="bl text-[16px] w-[141px] h-[44px] rounded-[24px] text-[#52483E] border-2 hover:text-white duration-700">Buy Now</button>
+                            </div>
+                            <br><br>
+                            <div>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="./Cpu.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">R1 Chip</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="./SpeakerSimpleSlash.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">2x more Active Noise Cancellation</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="./UserSound.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">Personalized Spatial Audio</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="./Equalizer.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">Lossless Audio</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="" alt="">
+                                    <p class="text-[18px] text-[#666666]  border-t-2 text-center">None</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="" alt="">
+                                    <p class="text-[18px] text-[#666666]  border-t-2 text-center">None</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="./BatteryCharging.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">Up to 17 hours of listening</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">                           
+                                    <p class="text-[18px] text-[#666666] border-t-2 text-center">None</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="Microphone.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">5 microphones total</p>
+                                </div>                              
+                            </div>                        
+                        </div>
+                        <div class="p-[24px] sm: bg-white rounded-[24px] w-[486px] xl:h-[1580px]">
+                            <div class="rounded-[24px] xl:bg-[#F5F5F5] p-[24px] flex items-center justify-center flex-col">
+                                <h2 class="font-semibold text-[42px] text-[#52483E]">Flow II</h2>
+                                <img class="hover:scale-120 duration-700    " src="./headphones(green) 1.svg" alt="">
+                                <p class="text-[#8B8782] text-[18px]">Starting at $320</p>
+                                <br>
+                                <button class="bl text-[16px] w-[141px] h-[44px] rounded-[24px] text-[#52483E] border-2 hover:text-white duration-700">Buy Now</button>
+                            </div>
+                            <br><br>
+                            <div class="xl:translate-y-0">
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="./Cpu.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">R2 Chip</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="./SpeakerSimpleSlash.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">Active Noise Cancellation</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="./UserSound.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">Personalized Spatial Audio</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <p class="text-[18px] text-[#666666] border-t-2 text-center">None</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="./Ear.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">Hearing Test and Hearing Protection</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="./HandTap.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">Touch sensor</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="./BatteryCharging.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">Up to 6 hours of listening</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">   
+                                    <img class="mb-[10px]" src="./Drop.svg" alt="">                        
+                                    <p class="text-[18px] text-[#666666] text-center">Water resistant</p>
+                                </div>
+                                <br><br>
+                                <div class="flex items-center justify-center flex-col">
+                                    <img class="mb-[10px]" src="Microphone.svg" alt="">
+                                    <p class="text-[18px] text-[#666666] text-center">Dual beamforming microphones</p>
+                                </div>                              
+                            </div>  
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>  
+        <section class="bg-gray-200 py-[80px]">
+            <div class="container max-w-7xl mx-auto">
+                <div class="text-center">
+                    <h2 class="text-[#52483E] font-semibold xl:text-[42px] sm:text-[52px] xl:w-[860px] sm:w-[300px] mx-auto">Sound. Presence. Purpose.</h2>
+                    <br>
+                    <p class="xl:text-[20px] sm:text-[20px] text-[#8B8782] xl:w-[860px] sm:w-[300px] mx-auto">Focused on crafting immersive audio experiences. <br> 
+                    We believe sound should not just be heard—it should move you.</p>
+                    <br>
+                    <div class="flex items-center justify-center gap-[30px]">
+                        <button class=" text-[#8B8782] xl:w-[144px] xl:h-[44px] xl:text-[16px] sm:text-[16px] sm:w-[144px] sm:h-[44px] rounded-[24px] bg-transparent border-2 border-[#8B8782] hover:bg-white hover:text-black hover:border-white duration-500">Aura Pro II</button>
+                        <button class=" text-[#8B8782] rounded-[24px] xl:text-[16px] sm:text-[16px] xl:w-[112px] xl:h-[44px] sm:w-[112px] sm:h-[44px] bg-transparent border-2 border-[#8B8782] hover:bg-white hover:text-black hover:border-white duration-500">Flow II</button>
+                    </div>
+                </div>
+            </div>
+        </section>      
+    </main>
+      <footer class="py-[30px] bg-gray-200 border-[#8B8782] border-1">
+        <div class="container max-w-7xl mx-auto">
+            <div class="flex items-center justify-between xl:flex-row sm:flex-col">
+                <div class="flex gap-[5px] xl:flex sm:hidden">
+                    <img class="xl:w-[26px] xl:h-[26px] sm:w-[26px] sm:h-[26px]" src="./Waveform.svg" alt="">
+                    <h1 class="font-semibold xl:text-[20px] sm:text-[20px] text-[#52483E]">Resonance</h1>
+                </div>
+                <p class="xl:text-[16px] sm:text-[18px] text-[#52483E] xl:m-0 sm:mb-[20px]">© 2025 Resonance. All rights reserved.</p>
+                <div class="flex items-center gap-[20px]">
+                    <img src="./DiscordLogo.svg" alt="">
+                    <img src="./XLogo.svg" alt="">
+                    <img src="./MetaLogo.svg" alt="">
+                </div>
+            </div>
+        </div>
+    </footer>  
+</body>
+</html>
